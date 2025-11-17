@@ -1,21 +1,52 @@
-langchain==0.3.7
-langchain-community==0.3.5
+# Core LangChain packages
+langchain>=0.3.7
+langchain-community>=0.3.7
+langchain-core>=0.3.7
+# langchain-openai>=0.2.0
+pydantic>=2.8
+
+# LangChain integrations
 langchain-ollama==0.2.0
 langchain-qdrant==0.2.0
-langchain-postgres==0.1.2
+langchain-postgres==0.0.16
+langchain-huggingface==0.1.2
+
+# Vector store and database
 qdrant-client==1.12.1
 psycopg2-binary==2.9.10
-sqlalchemy==2.0.36
+SQLAlchemy>=2.0.36
+# sqlalchemy==2.0.36 # langchain will install required version
+
+# Embeddings and ML
 sentence-transformers==3.3.1
-langchain-huggingface==0.1.2
+torch>=2.0.0  # Added - required for sentence-transformers
+transformers>=4.36.0  # Added - required for sentence-transformers
+
+# Document processing
 pypdf==5.1.0
 python-dotenv==1.0.1
-fastapi==0.115.5
-uvicorn==0.32.1
-pydantic==2.10.3
 tiktoken==0.8.0
-unstructured==0.16.5
+unstructured[pdf]==0.16.5  # Modified to include PDF support
+python-magic==0.4.27  # Added - required for unstructured
+#python-magic-bin==0.4.14  # Added for Windows support
+python-docx==1.2.0  # Added for DOCX support
+
+# API and web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1  # Modified to include standard extras
+pydantic==2.10.3
+pydantic-settings==2.6.1  # Added - for settings management
+python-multipart==0.0.12
+
+# LLM
 ollama==0.4.4
+
+# Data processing
 numpy==1.26.4
 pandas==2.2.3
-python-multipart==0.0.12
+
+# Additional useful packages
+aiofiles==24.1.0  # For async file operations
+# httpx==0.28.0  # Better HTTP client
+tenacity==9.0.0  # For retry logic
+tqdm==4.67.1  # Progress bars

@@ -35,5 +35,5 @@ A production-ready Retrieval-Augmented Generation (RAG) system using multiple sp
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/multi-agent-rag.git
+git clone https://github.com/skrpandey/multi-agent-rag.git
 cd multi-agent-rag
